@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio dos 15 Segredos</title>
+    <style>
+        :root {
+            --cor-fase1: #ff9ff3;
+            --cor-fase2: #48dbfb;
+            --cor-fase3: #1dd1a1;
+            --cor-erro: #ff6b6b;
+            --cor-acerto: #2ecc71;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f6fa;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .game-container {
+            background: white;
+            border-radius: 25px;
+            padding: 30px;
+            width: 100%;
+            max-width: 600px;
+            margin: 20px auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        /* ... (mantenha todo o restante do CSS original) ... */
+    </style>
+</head>
+<body>
+    <!-- ... (mantenha todo o restante do HTML original) ... -->
+
+    <script>
+        // Adicione este código no início do seu JavaScript para debug:
+        console.log("Arquivo carregado com UTF-8");
+        
+        // ... (mantenha todo o restante do JS original) ...
+
+        // Função adicional para mobile
+        function adjustForMobile() {
+            if (window.innerWidth < 768) {
+                document.querySelectorAll('input').forEach(input => {
+                    input.style.fontSize = '16px'; // Tamanho ideal para mobile
+                });
+            }
+        }
+        window.addEventListener('resize', adjustForMobile);
+        adjustForMobile();
+    </script>
+</body>
+</html>
